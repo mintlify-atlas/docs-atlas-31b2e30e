@@ -1,0 +1,101 @@
+{
+  "projectType": "saas",
+  "projectName": "Bolsa de Empleo MisMinistros",
+  "projectDescription": "A job board platform for MisMinistros Costa Rica with user authentication, role-based access control, and comprehensive user management.",
+  "theme": "linden",
+  "primaryColor": "#0066CC",
+  "lightColor": "#4A90E2",
+  "darkColor": "#003D7A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/authentication",
+              "features/user-management",
+              "features/role-based-access"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/setup",
+              "deployment/configuration",
+              "deployment/docker",
+              "deployment/database"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/jwt-authentication",
+              "security/best-practices"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/login"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/overview",
+              "api/users/endpoints"
+            ]
+          },
+          {
+            "group": "Data Models",
+            "pages": [
+              "api/models/usuario",
+              "api/models/rol",
+              "api/models/usuario-rol"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT-based authentication with secure cookie storage",
+    "Role-based access control system",
+    "User registration and management",
+    "Entity Framework Core with SQL Server",
+    "RESTful API with Swagger documentation",
+    "ASP.NET Core MVC web interface",
+    "Docker containerization support",
+    "Session management and security"
+  ],
+  "publicApiSurface": [
+    "POST /api/Acceso/auth/login - User authentication",
+    "GET /api/Usuarios/GetAll - Get all users",
+    "GET /api/Usuarios/{id} - Get user by ID",
+    "POST /api/Usuarios - Create new user",
+    "PUT /api/Usuarios/{id} - Update user",
+    "DELETE /api/Usuarios/{id} - Delete user",
+    "Usuario model - User entity with validation",
+    "Rol model - Role entity",
+    "UsuarioRol model - User-role relationship",
+    "Login model - Login credentials",
+    "IjwToken interface - JWT token generation",
+    "Ilogin interface - Login service",
+    "AppDbContext - Entity Framework database context"
+  ]
+}
